@@ -7,6 +7,11 @@ The population data for the base/launch year, broken down by race, sex, and sing
   + Due to issues with the 2020 Census a blended approach is used instead of just using the decennial Census.
   + [2016-2020 5-year ACS PUMS person files](https://www.census.gov/programs-surveys/acs/microdata.html)
   + [San Diego County population projections from CA DOF vintage 2020 (2021.7.14)](https://dof.ca.gov/forecasting/demographics/projections/)
+  + [2020 Census: Redistricting File (Public Law 94-171) Dataset for California](https://www.census.gov/data/datasets/2020/dec/2020-census-redistricting-summary-file-dataset.html)
   + [San Diego County population estimates from CA DOF vintage 2022 (E-5 Population and Housing Estimates for Cities, Counties, and the State)](https://dof.ca.gov/forecasting/demographics/estimates/)
 * Base/Launch Years 2010-2019
   + **TBD**
+
+## 3 Methods
+### Base/Launch Years 2020+
+Creates a blended estimate of the total population distribution by race, sex, and single year of age using the 5-year PUJMS persons file and the CA DOF population projections. The blended estimate uses the average of the 5-year ACS PUMS and DOF projection populations for ages <= 90 and reverts to solely using the DOF projection population for ages > 90.
