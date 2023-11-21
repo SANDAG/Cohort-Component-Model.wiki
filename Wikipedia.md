@@ -1,1 +1,0 @@
-* [CCM Overview](https://github.com/SANDAG/Cohort-Component-Model/wiki/CCM-Overview)
