@@ -2,6 +2,8 @@
 
 The population data for the base/launch year, broken down by race, sex, and single year of age, initiates the main forecast program. The program uses the base/launch year population data to generate forecasted data for the subsequent increment which then serves as the base for generating the forecast for the following increment. In each iteration of the forecast loop, the starting point is the increment from the previous loop. This cycle continues until the forecast reaches the horizon year.
 
+Included in the base/launch year population process is a sub-module splitting the active-duty military population out from the total population within race, sex, and single year of age. This is run as an add-on sub-module after the base/launch year population data is generated as is described at this page.
+
 ## 2 Input Datasets
 ### Base/Launch Years 2020+
 Due to issues with the 2020 Census, a blended approach is used instead of the decennial Census.
