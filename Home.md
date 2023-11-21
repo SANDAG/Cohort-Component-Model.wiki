@@ -2,7 +2,7 @@
 
 ## 1 Overview
 
-The Cohort Component Model (CCM) is a demographic modeling system used to project the population and households of the region. SANDAG’s Regional Forecast is developed using assumptions regarding fertility, mortality, migration and headship rates that align with the future economy of the San Diego Metropolitan Area. In summary, the SANDAG’s CCM generates annual projections of the demographic characteristics and household characteristics to ensure interconnectedness among the demographic components. The CCM includes 7 input modules, a main forecast module, and IPF/Rounding module. The detailed methodologies for each sub-module are specified in their relevant sub-sections.
+The Cohort Component Model (CCM) is a demographic modeling system used to project the population and households of the region. SANDAG’s Regional Forecast is developed using assumptions regarding fertility, mortality, migration and headship rates that align with the future economy of the San Diego Metropolitan Area. In summary, the SANDAG’s CCM generates annual projections of the demographic characteristics and household characteristics to ensure interconnectedness among the demographic components. The CCM includes input modules, a main forecast module, and IPF/Rounding module. The detailed methodologies for each sub-module are specified in their relevant sub-sections.
 
 #### Table 1: CCM Input Modules
 | CCM Input Modules | Description |
