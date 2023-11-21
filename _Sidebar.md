@@ -4,5 +4,5 @@
 <details open>
     <summary>Input Modules</summary>
     <ul>
-        <li><a href="Base-Year-Population">Base-Year-Population</a></li>
+        <li><a href="Base-Year-Population">Base Year Population</a></li>
     </ul>
