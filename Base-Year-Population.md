@@ -14,4 +14,8 @@ Due to issues with the 2020 Census, a blended approach is used instead of the de
 
 ## 3 Methods
 ### Base/Launch Years 2020+
-Creates a blended estimate of the total population distribution by race, sex, and single year of age using the 5-year PUJMS persons file and the CA DOF population projections. The blended estimate uses the average of the 5-year ACS PUMS and DOF projection populations for ages <= 90 and reverts to solely using the DOF projection population for ages > 90.
+Creates a blended estimate of the total population distribution by race, sex, and single year of age using the 5-year PUJMS persons file and the CA DOF population projections.
+
+* Creates blended estimate of population broken down by race, sex, and single year of age using the average of the 5-year ACS PUMS and DOF projection populations for ages <= 90. Reverts to solely using the DOF projection population for ages > 90.
+* Resulting population scaled within race categories to match the 2020 Census Redistricting File values.
+* Population is then scaled such that the total population matches the San Diego County population estimate from CA DOF for the chosen base/launch year.
