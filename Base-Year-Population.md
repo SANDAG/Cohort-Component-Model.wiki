@@ -19,3 +19,6 @@ Creates a blended estimate of the total population distribution by race, sex, an
 * Creates blended estimate of population broken down by race, sex, and single year of age using the average of the 5-year ACS PUMS and DOF projection populations for ages <= 90. Reverts to solely using the DOF projection population for ages > 90. This method ensures a balanced race, sex, and age distribution.
 * Resulting population scaled within race categories to match the 2020 Census Redistricting File values.
 * Population is then scaled such that the total population matches the San Diego County population estimate from CA DOF for the chosen base/launch year.
+
+## 4 Repository Location
+The main classes, methods, and utilities associated with generating the base/launch year population are contained in **python/base_yr.py**.
