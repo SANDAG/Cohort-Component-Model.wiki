@@ -12,3 +12,14 @@ Included in the base/launch year population process is a sub-module splitting th
 * [DMDC Military and Civilian Personnel by Service/Agency by State/Country](https://dwp.dmdc.osd.mil/dwp/app/dod-data-reports/workforce-reports)
 
 ## 3 Methods
+
+### Base/Launch Years 2018+
+* Take the base/launch year 5-year ACS PUMS persons files active-duty military population within race, sex, and single year of age for the San Diego region.
+* Scale the population such that the total active-duty military population matches the total active-duty military population from the SDMAC MEIR for the chosen base/launch year.
+* If there exists any race, sex, and single year of age categories where the active-duty military population exceeds the total population, set the active-duty military population to the total population and distribute the excess active-duty military population proportionately within categories where the active-duty military population is less than the total population. Repeat this process until no category has active-duty military population that exceeds the total population.
+
+### Base/Launch Years 2010-2017
+* Take the base/launch year 5-year ACS PUMS persons files active-duty military population within race, sex, and single year of age for the State of California.
+* Scale the population such that the total active-duty military population matches the total active-duty military population from the DMDC Location Report for the chosen base/launch year.
+* Select the scaled active-duty military population within race, sex, and single year of age for the San Diego region.
+* If there exists any race, sex, and single year of age categories where the active-duty military population exceeds the total population, set the active-duty military population to the total population and distribute the excess active-duty military population proportionately within categories where the active-duty military population is less than the total population. Repeat this process until no category has active-duty military population that exceeds the total population.
