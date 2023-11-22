@@ -5,4 +5,8 @@
     <summary>Input Modules</summary>
     <ul>
         <li><a href="Base-Year-Population">Base Year Population</a></li>
+        <ul>
+            <li><a href="Base-Year-Active‐Duty-Military">Active-Duty Military</a></li>
+        </ul>
     </ul>
+</details>
