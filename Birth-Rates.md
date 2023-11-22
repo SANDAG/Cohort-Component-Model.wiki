@@ -13,4 +13,4 @@ Crude birth rates are calculated within race and single year of age, restricted 
 * Crude birth rates are then calculated simply as births divided population within race and 5-year age groups and assigned back to single year of age groups.
 
 #### Table 1: CDC WONDER Exports
-_Note there is preference given to using actual race/ethnicity category data when available (in 2018 the ucd-icd10-expanded becomes available), 5-year rates, and never including both 2020 and 2021 datasets together due to the outsize impact of COVID-19; in that respective order._
+_Note that pre-2018 the Non-Hispanic Native Hawaiian and Pacific Islander and Non-Hispanic More than one race categories do not exist (in 2018 the natality-expanded-current becomes available) so the average birth rates across all race/ethnicity groups are assigned to these categories nothing that the Non-Hispanic Asian birth rate is likely inflated (due to including Non-Hispanic Native Hawaiian and Pacific Islander births) as well as all other Non-Hispanic race/ethnicity groups (due to including Non-Hispanic More than one race births)._
