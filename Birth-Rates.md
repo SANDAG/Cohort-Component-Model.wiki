@@ -14,3 +14,14 @@ Crude birth rates are calculated within race and single year of age, restricted 
 
 #### Table 1: CDC WONDER Exports
 _Note that pre-2018 the Non-Hispanic Native Hawaiian and Pacific Islander and Non-Hispanic More than one race categories do not exist (in 2018 the natality-expanded-current becomes available) so the average birth rates across all race/ethnicity groups are assigned to these categories nothing that the Non-Hispanic Asian birth rate is likely inflated (due to including Non-Hispanic Native Hawaiian and Pacific Islander births) as well as all other Non-Hispanic race/ethnicity groups (due to including Non-Hispanic More than one race births)._
+
+| Base/Launch Year | Race/Ethnicity | File |
+| :---------------:| :------------: | :--: |
+| 2010-2017 | Hispanic | Hispanic or Latino; natality-current; (2008-2015)-(2010-2017); San Diego County.txt |
+| 2010-2017 | White alone | Non-Hispanic White; natality-current; (2008-2015)-(2010-2017); San Diego County.txt |
+| 2010-2017 | Black or African American alone | Non-Hispanic Black or African American; natality-current; (2008-2015)-(2010-2017); San Diego County.txt |
+| 2010-2017 | American Indian or Alaska Native alone | Non-Hispanic Asian or Pacific Islander; natality-current; (2008-2015)-(2010-2017); San Diego County.txt |
+| 2010-2017 | Native Hawaiian and Other Pacific Islander alone | None |
+| 2010-2017 | Two or More Races | None |
+| 2010-2017 | Missing Ethnicity | Missing Ethnicity All Race; natality-expanded-current; (2008-2015)-(2010-2017); San Diego County.txt |
+| 2010-2017 | Missing Race| All Ethnicity Missing Race; natality-expanded-current; (2008-2015)-(2010-2017); San Diego County.txt |
