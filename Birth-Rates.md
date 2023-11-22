@@ -33,3 +33,6 @@ _Note that pre-2018 the Non-Hispanic Native Hawaiian and Pacific Islander and No
 | 2018-2022 | Two or More Races | Non-Hispanic More than one race; natality-expanded-current; (2016-2020)-(2018-2022); San Diego County.txt |
 | 2018-2022 | Missing Ethnicity | Missing Ethnicity All Race; natality-expanded-current; (2016-2020)-(2018-2022); San Diego County.txt |
 | 2018-202 | Missing Race| All Ethnicity Missing Race; natality-expanded-current; (2016-2020)-(2018-2022); San Diego County.txt |
+
+## 4 Repository Location
+The main classes, methods, and utilities associated with creating crude death rates are contained in python/birth_rates.py
