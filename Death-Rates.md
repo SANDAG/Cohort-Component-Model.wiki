@@ -10,3 +10,14 @@ Crude death rates are calculated within race, sex, and single year of age.
 ## 3 Methods
 * Death rates are calculated for ages < 85 from CDC WONDER by simply dividing raw deaths by population for each race, sex, and single year of age category after setting "Suppressed" raw deaths (values < 10) to values of 4.5 and 0 raw deaths to values of 1. This strategy avoids missing value records and implausible 0% death rates. The CDC WONDER data sources used for each base/launch year within race/ethnicity categories is shown below.
 * For ages >= 85 the Social Security Actuarial Life Table is used for the chosen base/launch year, substituting the 2019 dataset for base/launch years 2020 and 2021 due to the outsize impact of COVID-19 on geriatric death rates. Note that there was no data published for 2012 or 2018 so those base/launch years default to the previous years of 2011 and 2017.
+
+#### Table 1: CDC WONDER Exports
+_Note there is preference given to using actual race/ethnicity category data when available (in 2018 the ucd-icd10-expanded becomes available), 5-year rates, and never including both 2020 and 2021 datasets together due to the outsize impact of COVID-19; in that respective order._
+| Base/Launch Year | Race/Ethnicity | File |
+| :---------------:| :------------: | :--: |
+| 2010-2017 | Hispanic | Hispanic or Latino; ucd-icd10; (2006-2013)-(2010-2017); Five Counties.txt |
+| 2010-2017 | White alone | Non-Hispanic White; ucd-icd10; (2006-2013)-(2010-2017); California (06).txt |
+| 2010-2017 | Black or African American alone | Non-Hispanic Black or African American; ucd-icd10; (2006-2013)-(2010-2017); Arizona (04), California (06), Oregon (41), Washington (53).txt |
+| 2010-2017 | American Indian or Alaska Native alone | Non-Hispanic Asian or Pacific Islander; ucd-icd10; (2006-2013)-(2010-2017); Arizona (04), California (06), Oregon (41), Washington (53).txt |
+| 2010-2017 | Native Hawaiian and Other Pacific Islander alone | All Origins and Races; ucd-icd10; (2006-2013)-(2010-2017); California (06).txt |
+| 2010-2017 | Two or More Races | All Origins and Races; ucd-icd10; (2006-2013)-(2010-2017); California (06).txt |
