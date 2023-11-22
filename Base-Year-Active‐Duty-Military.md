@@ -23,3 +23,6 @@ Included in the base/launch year population process is a sub-module splitting th
 * Scale the population such that the total active-duty military population matches the total active-duty military population from the DMDC Location Report for the chosen base/launch year.
 * Select the scaled active-duty military population within race, sex, and single year of age for the San Diego region.
 * If there exists any race, sex, and single year of age categories where the active-duty military population exceeds the total population, set the active-duty military population to the total population and distribute the excess active-duty military population proportionately within categories where the active-duty military population is less than the total population. Repeat this process until no category has active-duty military population that exceeds the total population.
+
+## 4 Repository Location
+The main classes, methods, and utilities associated with generating the base/launch year population and active-duty military sub-module are contained in **python/base_yr.py**.
