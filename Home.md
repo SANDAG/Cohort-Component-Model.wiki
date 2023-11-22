@@ -8,7 +8,7 @@ The Cohort Component Model (CCM) is a demographic modeling system used to projec
 | CCM Input Modules | Description |
 | ----------------- | ----------- |
 | [Base Year](https://github.com/SANDAG/Cohort-Component-Model/wiki/Base-Year-Population) | Generates base year population by race, sex, and single year of age. |
-| Death (Mortality) | Crude death rates by race, sex, and single year of age. |
+| [Death (Mortality)](https://github.com/SANDAG/Cohort-Component-Model/wiki/Death-Rates) | Crude death rates by race, sex, and single year of age. |
 | Birth (Fertility) | Crude birth rates by race and single year of age. |
 
 
