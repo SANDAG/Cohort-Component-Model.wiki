@@ -9,7 +9,7 @@ Crude birth rates are calculated within race and single year of age, restricted 
 
 ## 3 Methods
 * Birth rates are calculated using CDC WONDER Natality births for 5-year age groups ranging from ages 15 to 44 setting "Suppressed" raw births (values < 10) to values of 4.5. 
-* Births are merged with the base/launch year population (aggregated to 5-year age groups), inflated to account for the % of births attributed to "unknown" race/ethnicity groups, and then QC'ed to ensure no race or 5-year age group contains 0 births or births greater than the total population within the category. Note that no inflation factor is made to account for births assigned to under 15 or 45+ ages.
+* Births are merged with the base/launch year population (aggregated to 5-year age groups), inflated to account for the % of births attributed to "unknown" race/ethnicity groups, and then QC'ed to ensure no race or 5-year age group contains 0 births or births greater than the total population within the category. Note that no inflation factor is made to account for births assigned to under 15 or 45+ age groups that are excluded.
 * Crude birth rates are then calculated simply as births divided population within race and 5-year age groups and assigned back to single year of age groups.
 
 #### Table 1: CDC WONDER Exports
