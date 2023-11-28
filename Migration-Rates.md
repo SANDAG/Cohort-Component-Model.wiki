@@ -7,7 +7,7 @@ Crude in/out migration rates are calculated within race, sex, and single year of
 * [Base/Launch Year Population](https://github.com/SANDAG/Cohort-Component-Model/wiki/Base-Year-Population)
 
 ## 3 Methods
-* Migration rates are calculated using the base/launch year 5-year ACS PUMS person files removing active-duty military and selecting the counts of both foreign and domestic migrants into and out of San Diego County.
+* Migration rates are calculated using the base/launch year 5-year ACS PUMS person files removing active-duty military and selecting the counts of both foreign and domestic migrants into and out of San Diego County. It is important to note that no distinction is made between foreign and domestic migration.
 * The counts of in/out migrants are merged with the base/launch year population and crude in/out migration rates are calculated simply as total in/out migrants divided by the base/launch year non-military population. Migration rates >20% are then set to 20% within race, sex, and single year of age categories.
 
 ## 4 Repository Location
