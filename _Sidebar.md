@@ -10,5 +10,6 @@
         </ul>
         <li><a href="Death-Rates">Death Rates</a></li>
         <li><a href="Birth-Rates">Birth Rates</a></li>
+        <li><a href="Migration-Rates">Migration Rates</a></li>
     </ul>
 </details>
