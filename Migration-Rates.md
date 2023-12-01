@@ -3,7 +3,7 @@ Crude in/out migration rates are calculated within race, sex, and single year of
 * **TBD - Allow users to set either in/out or net migration control totals for each increment.**
 
 ## 2 Input Datasets
-* [The base/launch year 5-year ACM PUMS persons files](https://www.census.gov/programs-surveys/acs/microdata.html)
+* [The base/launch year 5-year ACS PUMS persons files](https://www.census.gov/programs-surveys/acs/microdata.html)
 * [Base/Launch Year Population](https://github.com/SANDAG/Cohort-Component-Model/wiki/Base-Year-Population)
 
 ## 3 Methods
