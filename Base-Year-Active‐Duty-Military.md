@@ -5,12 +5,12 @@ Included in the base/launch year population process is a sub-module splitting th
 
 ### Base/Launch Years 2018+
 * [Base/Launch Year Population](https://github.com/SANDAG/Cohort-Component-Model/wiki/Base-Year-Population)
-* [The base/launch year 5-year ACM PUMS persons files](https://www.census.gov/programs-surveys/acs/microdata.html)
+* [The base/launch year 5-year ACS PUMS persons files](https://www.census.gov/programs-surveys/acs/microdata.html)
 * [SDMAC Military Economic Impact Report (MEIR)](https://sdmac.org/reports/past-sdmac-economic-impact-reports/)
 
 ### Base/Launch Years 2010-2017
 * [Base/Launch Year Population](https://github.com/SANDAG/Cohort-Component-Model/wiki/Base-Year-Population)
-* [The base/launch year 5-year ACM PUMS persons files](https://www.census.gov/programs-surveys/acs/microdata.html)
+* [The base/launch year 5-year ACS PUMS persons files](https://www.census.gov/programs-surveys/acs/microdata.html)
 * [DMDC Military and Civilian Personnel by Service/Agency by State/Country](https://dwp.dmdc.osd.mil/dwp/app/dod-data-reports/workforce-reports)
 
 ## 3 Methods
