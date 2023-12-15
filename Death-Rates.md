@@ -1,5 +1,5 @@
 ## 1 Overview
-Crude death rates are calculated within race, sex, and single year of age.
+Crude death rates are calculated within race, sex, and single year of age for each increment from the base year up to the launch year.
 * **TBD - Utility to grow/decay death rates to meet horizon year expectations.**
 
 ## 2 Input Datasets
@@ -13,7 +13,7 @@ Crude death rates are calculated within race, sex, and single year of age.
 
 #### Table 1: CDC WONDER Exports
 _Note there is preference given to using actual race/ethnicity category data when available (in 2018 the ucd-icd10-expanded becomes available), 5-year rates, and never including both 2020 and 2021 datasets together due to the outsize impact of COVID-19; in that respective order._
-| Base/Launch Year | Race/Ethnicity | File |
+| Increment Year | Race/Ethnicity | File |
 | :---------------:| :------------: | :--: |
 | 2010-2017 | Hispanic | Hispanic or Latino; ucd-icd10; (2006-2013)-(2010-2017); Five Counties.txt |
 | 2010-2017 | White alone | Non-Hispanic White; ucd-icd10; (2006-2013)-(2010-2017); California (06).txt |
