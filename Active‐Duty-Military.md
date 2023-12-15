@@ -1,5 +1,5 @@
 ## 1 Overview
-Included in the base year population process is a sub-module splitting the active-duty military population out from the total population within race, sex, and single year of age. This is run after the base year population data is generated and then for each subsequent increment year up to the launch year. The active-duty military population is then held constant for all subsequent increments past the launch year.
+The Active-Duty military population is split out from the total population within race, sex, and single year of age. This is run after base year population data is generated and then for each subsequent increment year up to the launch year. The active-duty military population is then held constant for all subsequent increments past the launch year.
 
 ## 2 Input Datasets
 
