@@ -1,5 +1,5 @@
 ## 1 Overview
-Crude group quarters and household formation rates calculated within race, sex, and single year of age.
+Crude group quarters and household formation rates calculated within race, sex, and single year of age for each increment from the base year up to the launch year.
 * **TBD Include CONCEP Estimates control in household formation rate.**
 
 ## 2 Input Datasets
@@ -7,7 +7,10 @@ Crude group quarters and household formation rates calculated within race, sex, 
 * [San Diego County estimates from CA DOF (E-5 Population and Housing Estimates for Cities, Counties, and the State)](https://dof.ca.gov/forecasting/demographics/estimates/)
 
 ## 3 Methods
-* Take the base/launch year 5-year ACS PUMS persons file for the San Diego region, scaling the group quarters population to match the total group quarters population from the base/launch year San Diego County estimates from CA DOF.
+* Take the increment year 5-year ACS PUMS persons file for the San Diego region, scaling the group quarters population to match the total group quarters population for the increment year from the San Diego County estimates from CA DOF using the vintage from the chosen launch year.
+
+If there exists any race, sex, and single year of age categories where the group quarters population exceeds the total population, set the group quarters population to the total population and distribute the excess group quarters population proportionately within categories where the group quarters population is less than the total population. Repeat this process until no category has group quarters population that exceeds the total population.
+
 * For single year of age categories 70 years and below, calculate the group quarters and household formation (head of household) rates.
 * For single year of age categories above 70 years
   * Calculate the group quarters rate within sex combining all races and ages and apply this uniform rate to all ages above 70 years
