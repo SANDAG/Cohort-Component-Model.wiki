@@ -8,9 +8,7 @@ Crude group quarters and household formation rates calculated within race, sex, 
 
 ## 3 Methods
 * Take the increment year 5-year ACS PUMS persons file for the San Diego region, scaling the group quarters population to match the total group quarters population for the increment year from the San Diego County estimates from CA DOF using the vintage from the chosen launch year.
-
-If there exists any race, sex, and single year of age categories where the group quarters population exceeds the total population, set the group quarters population to the total population and distribute the excess group quarters population proportionately within categories where the group quarters population is less than the total population. Repeat this process until no category has group quarters population that exceeds the total population.
-
+* If there exists any race, sex, and single year of age categories where the group quarters population exceeds the total population, set the group quarters population to the total population and distribute the excess group quarters population proportionately within categories where the group quarters population is less than the total population. Repeat this process until no category has group quarters population that exceeds the total population.
 * For single year of age categories 70 years and below, calculate the group quarters and household formation (head of household) rates.
 * For single year of age categories above 70 years
   * Calculate the group quarters rate within sex combining all races and ages and apply this uniform rate to all ages above 70 years
