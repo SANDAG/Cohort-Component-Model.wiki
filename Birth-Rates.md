@@ -1,5 +1,5 @@
 ## 1 Overview
-Crude birth rates are calculated within race and single year of age, restricted to females aged 15-44.
+Crude birth rates are calculated within race and single year of age, restricted to females aged 15-44, for each increment from the base year up to the launch year.
 * **TBD - Utility to grow/decay birth rates to meet horizon year expectations.**
 
 ## 2 Input Datasets
@@ -9,13 +9,13 @@ Crude birth rates are calculated within race and single year of age, restricted 
 
 ## 3 Methods
 * Birth rates are calculated using CDC WONDER Natality births for 5-year age groups ranging from ages 15 to 44 setting "Suppressed" raw births (values < 10) to values of 4.5 and dividing the raw births by three, as 3-years of births are always from CDC WONDER.
-* Births are merged with the base/launch year population (aggregated to 5-year age groups), inflated to account for the % of births attributed to "unknown" race/ethnicity groups, and then QC'ed to ensure no race or 5-year age group contains 0 births or births greater than the total population within the category. Note that no inflation factor is made to account for births assigned to under 15 or 45+ age groups that are excluded.
+* Births are merged with the population (aggregated to 5-year age groups), inflated to account for the % of births attributed to "unknown" race/ethnicity groups, and then QC'ed to ensure no race or 5-year age group contains 0 births or births greater than the total population within the category. Note that no inflation factor is made to account for births assigned to under 15 or 45+ age groups that are excluded.
 * Crude birth rates are then calculated simply as births divided population within race and 5-year age groups and assigned back to single year of age groups.
 
 #### Table 1: CDC WONDER Exports
 _Note that pre-2018 the Non-Hispanic Native Hawaiian and Pacific Islander and Non-Hispanic More than one race categories do not exist (in 2016 the natality-expanded-current becomes available so 2018 is the first year 3-years of births are available) so the average birth rates across all race/ethnicity groups are assigned to these categories nothing that the Non-Hispanic Asian birth rate is likely inflated (due to including Non-Hispanic Native Hawaiian and Pacific Islander births) as well as all other Non-Hispanic race/ethnicity groups (due to including Non-Hispanic More than one race births)._
 
-| Base/Launch Year | Race/Ethnicity | File |
+| Increment Year | Race/Ethnicity | File |
 | :---------------:| :------------: | :--: |
 | 2010-2017 | Hispanic | Hispanic or Latino; natality-current; (2008-2015)-(2010-2017); San Diego County.txt |
 | 2010-2017 | White alone | Non-Hispanic White; natality-current; (2008-2015)-(2010-2017); San Diego County.txt |
