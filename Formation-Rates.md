@@ -3,7 +3,7 @@ Crude group quarters and household formation rates calculated within race, sex, 
 * **TBD Include CONCEP Estimates control in household formation rate.**
 
 ## 2 Input Datasets
-* [The base/launch year 5-year ACS PUMS persons files](https://www.census.gov/programs-surveys/acs/microdata.html)
+* [5-year ACS PUMS persons files](https://www.census.gov/programs-surveys/acs/microdata.html)
 * [San Diego County estimates from CA DOF (E-5 Population and Housing Estimates for Cities, Counties, and the State)](https://dof.ca.gov/forecasting/demographics/estimates/)
 
 ## 3 Methods
