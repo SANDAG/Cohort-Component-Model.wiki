@@ -5,7 +5,7 @@ Crude birth rates are calculated within race and single year of age, restricted 
 ## 2 Input Datasets
 * [CDC WONDER natality-current: Natality, 2007-2022](https://wonder.cdc.gov/natality-current.html)
 * [CDC WONDER natality-expanded-current: Natality, 2016-2022 expanded](https://wonder.cdc.gov/natality-expanded-current.html)
-* [Base/Launch Year Population](https://github.com/SANDAG/Cohort-Component-Model/wiki/Base-Year-Population)
+* Population data broken down by race, sex, and single year of age
 
 ## 3 Methods
 * Birth rates are calculated using CDC WONDER Natality births for 5-year age groups ranging from ages 15 to 44 setting "Suppressed" raw births (values < 10) to values of 4.5 and dividing the raw births by three, as 3-years of births are always from CDC WONDER.
