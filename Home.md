@@ -2,7 +2,7 @@
 
 ## 1 Overview
 
-The Cohort Component Model (CCM) is a demographic modeling system used to project the population and households of the region. The CCM is used to developed SANDAG's Regional Forecast using assumptions regarding fertility, mortality, migration and headship rates that align with the future economy of the San Diego Metropolitan Area. The detailed methodologies for each sub-module are specified in their relevant sub-sections.
+The Cohort Component Model (CCM) is a demographic modeling system used to project the population and households of the region. The Cohort Component Method is used to developed SANDAG's Regional Forecast using assumptions regarding fertility, mortality, migration and headship rates that align with the future economy of the San Diego Metropolitan Area. The detailed methodologies for each sub-module are specified in their relevant sub-sections.
 
 #### Table 1: CCM Input Modules
 | CCM Input Modules | Description |
@@ -16,6 +16,6 @@ The Cohort Component Model (CCM) is a demographic modeling system used to projec
 
 
 ## 2 Cohort Component Method
-The Cohort Component Method stands as a prominent legacy modeling approach within the field of Demography. Numerous Metropolitan Planning Organizations and federal governments, like the US Census Bureau, have extensively employed this methodology for national and statewide population projections. A notable advantage of the cohort-component method lies in its flexibility, allowing modelers to integrate diverse data sources and apply it across various projection scenarios and geographical scales. This model not only forecasts total population but also offers comprehensive insights into the demographic composition, including race, sex, and single year of age breakdowns. This model extends the traditional framework to forecast household characteristics using population structure. It encompasses households, group quarter population, household size, workers in households, households with kids/seniors, and householders in labor force. The figure below shows the main logic of SANDAG's Cohort Component Method.
+The Cohort Component Method stands as a prominent legacy modeling approach within the field of Demography. Numerous Metropolitan Planning Organizations and federal governments, like the US Census Bureau, have extensively employed this methodology for national, statewide, and local population projections. A notable advantage of the Cohort Component Method lies in its flexibility, allowing modelers to integrate diverse data sources and apply it across various projection scenarios and geographical scales. The model not only forecasts total population but also offers comprehensive insights into the demographic composition, including race, sex, and single year of age breakdowns. SANDAG's model extends the traditional framework to forecast household characteristics using population structure. It encompasses households, group quarter population, household size, the number of workers in households, households with kids/seniors, and householders in the labor force. The figure below shows the main logic of SANDAG's Cohort Component Model.
 
 [[/images/Figure 1 - CCM Logic.PNG]]
