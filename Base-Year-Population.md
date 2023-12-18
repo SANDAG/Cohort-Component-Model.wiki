@@ -1,6 +1,6 @@
 ## 1 Overview
 
-The population data for the base year, broken down by race, sex, and single year of age, initiates the main forecast program. The program uses the base year population data to generate forecasted data for the subsequent increment which then serves as the base for generating the forecast for the following increment. In each iteration of the forecast loop, the starting point is the increment from the previous loop. This cycle continues until the forecast reaches the horizon year.
+The population data for the base year, broken down by race, sex, and single year of age, initiates the main forecast program. The program uses the base year population data to generate forecasted data for the subsequent increment which then serves as the base for generating the forecast for the following increment.
 
 ## 2 Input Datasets
 ### Launch Years 2020+
