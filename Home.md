@@ -11,7 +11,7 @@ The Cohort Component Method stands as a prominent legacy modeling approach withi
 [[/images/Figure 1 - CCM Logic.PNG]]
 
 
-## 3 Methods
+## 3 Modules
 SANDAG's Cohort Component Module consists of input data modules, the main forecast loop, and an iterative proportional fitting and rounding utility. Detailed methodologies for each sub-module are specified in their relevant sub-sections.
 
 #### Table 1: CCM Input Modules
