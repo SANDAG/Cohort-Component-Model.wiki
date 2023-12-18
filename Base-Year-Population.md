@@ -2,8 +2,6 @@
 
 The population data for the base year, broken down by race, sex, and single year of age, initiates the main forecast program. The program uses the base year population data to generate forecasted data for the subsequent increment which then serves as the base for generating the forecast for the following increment. In each iteration of the forecast loop, the starting point is the increment from the previous loop. This cycle continues until the forecast reaches the horizon year.
 
-Included in the base year population process is a sub-module splitting the active-duty military population out from the total population within race, sex, and single year of age. This is run as an add-on sub-module after the base year population data is generated and then for all subsequent increment years. The Active-Duty Military sub-module [is described at this wiki page.](https://github.com/SANDAG/Cohort-Component-Model/wiki/Active%E2%80%90Duty-Military)
-
 ## 2 Input Datasets
 ### Launch Years 2020+
 Due to issues with the 2020 Census, a blended approach is used instead of the decennial Census to create the base year 2020 population.
