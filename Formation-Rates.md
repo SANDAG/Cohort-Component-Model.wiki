@@ -1,6 +1,5 @@
 ## 1 Overview
 Crude group quarters and household formation rates calculated within race, sex, and single year of age for each increment from the base year up to the launch year.
-* **TBD Include CONCEP Estimates control in household formation rate.**
 
 ## 2 Input Datasets
 * [5-year ACS PUMS persons files](https://www.census.gov/programs-surveys/acs/microdata.html)
