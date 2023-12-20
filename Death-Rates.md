@@ -18,7 +18,8 @@ _Note there is preference given to using actual race/ethnicity category data whe
 | 2010-2017 | Hispanic | Hispanic or Latino; ucd-icd10; (2006-2013)-(2010-2017); Five Counties.txt |
 | 2010-2017 | White alone | Non-Hispanic White; ucd-icd10; (2006-2013)-(2010-2017); California (06).txt |
 | 2010-2017 | Black or African American alone | Non-Hispanic Black or African American; ucd-icd10; (2006-2013)-(2010-2017); Arizona (04), California (06), Oregon (41), Washington (53).txt |
-| 2010-2017 | American Indian or Alaska Native alone | Non-Hispanic Asian or Pacific Islander; ucd-icd10; (2006-2013)-(2010-2017); Arizona (04), California (06), Oregon (41), Washington (53).txt |
+| 2010-2017 | American Indian or Alaska Native alone | Non-Hispanic American Indian or Alaska Native; ucd-icd10; (2006-2013)-(2010-2017); Arizona (04), California (06), Oregon (41), Washington (53).txt |
+| 2010-2017 | Asian | Non-Hispanic Asian or Pacific Islander; ucd-icd10; (2006-2013)-(2010-2017); Arizona (04), California (06), Oregon (41), Washington (53).txt |
 | 2010-2017 | Native Hawaiian and Other Pacific Islander alone | All Origins and Races; ucd-icd10; (2006-2013)-(2010-2017); California (06).txt |
 | 2010-2017 | Two or More Races | All Origins and Races; ucd-icd10; (2006-2013)-(2010-2017); California (06).txt |
 | | | |
