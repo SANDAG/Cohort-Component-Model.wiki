@@ -14,6 +14,7 @@ Crude group quarters and household formation rates calculated within race, sex, 
 * For single year of age categories above 70 years
   * Calculate the group quarters rate within sex combining all races and ages and apply this uniform rate to all ages above 70 years
   * Calculate the household formation rate within race and sex combining all ages and apply this uniform rate to all ages above 70 years
+* Finally, if there exists any race, sex, and single year of age categories such that the sum of the group quarters and household formation rates exceeds 1 proportionately adjust the group quarters and household formation rates within those categories such that that sum is equal to 1.
 
 ## 4 Repository Location
 The main classes, methods, and utilities associated with creating crude group quarters and household formation rates are contained in python/formation_rates.py
