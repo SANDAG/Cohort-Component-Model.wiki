@@ -26,6 +26,7 @@ _Note that pre-2018 the Non-Hispanic Native Hawaiian and Pacific Islander and No
 | 2010-2017 | Two or More Races | None |
 | 2010-2017 | Missing Ethnicity | Missing Ethnicity All Race; natality-current; (2008-2015)-(2010-2017); San Diego County.txt |
 | 2010-2017 | Missing Race| All Ethnicity Missing Race; natality-current; (2008-2015)-(2010-2017); San Diego County.txt |
+| | | |
 | 2018-2022 | Hispanic | Hispanic or Latino; natality-expanded-current; (2016-2020)-(2018-2022); San Diego County.txt |
 | 2018-2022 | White alone | Non-Hispanic White; natality-expanded-current; (2016-2020)-(2018-2022); San Diego County.txt |
 | 2018-2022 | Black or African American alone | Non-Hispanic Black or African American; natality-expanded-current; (2016-2020)-(2018-2022); San Diego County.txt |
