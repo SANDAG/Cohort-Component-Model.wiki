@@ -21,24 +21,28 @@ _Note there is preference given to using actual race/ethnicity category data whe
 | 2010-2017 | American Indian or Alaska Native alone | Non-Hispanic Asian or Pacific Islander; ucd-icd10; (2006-2013)-(2010-2017); Arizona (04), California (06), Oregon (41), Washington (53).txt |
 | 2010-2017 | Native Hawaiian and Other Pacific Islander alone | All Origins and Races; ucd-icd10; (2006-2013)-(2010-2017); California (06).txt |
 | 2010-2017 | Two or More Races | All Origins and Races; ucd-icd10; (2006-2013)-(2010-2017); California (06).txt |
+| | | |
 | 2018 | Hispanic | Hispanic or Latino; ucd-icd10; 2014-2018; Five Counties.txt |
 | 2018 | White alone | Non-Hispanic White; ucd-icd10; 2014-2018; California (06).txt |
 | 2018 | Black or African American alone | Non-Hispanic Black or African American; ucd-icd10; 2014-2018; Arizona (04), California (06), Oregon (41), Washington (53).txt |
 | 2018 | American Indian or Alaska Native alone | Non-Hispanic Asian or Pacific Islander; ucd-icd10; 2014-2018; Arizona (04), California (06), Oregon (41), Washington (53).txt |
 | 2018 | Native Hawaiian and Other Pacific Islander alone | Non-Hispanic Native Hawaiian or Other Pacific Islander; ucd-icd10-expanded; 2018; National.txt |
 | 2018 | Two or More Races | Non-Hispanic More than one race; ucd-icd10-expanded; 2018; National.txt |
+| | | |
 | 2019 | Hispanic | Hispanic or Latino; ucd-icd10; 2015-2019; Five Counties.txt |
 | 2019 | White alone | Non-Hispanic White; ucd-icd10; 2015-2019; California (06).txt |
 | 2019 | Black or African American alone | Non-Hispanic Black or African American; ucd-icd10; 2015-2019; Arizona (04), California (06), Oregon (41), Washington (53).txt |
 | 2019 | American Indian or Alaska Native alone | Non-Hispanic Asian or Pacific Islander; ucd-icd10; 2015-2019; Arizona (04), California (06), Oregon (41), Washington (53).txt |
 | 2019 | Native Hawaiian and Other Pacific Islander alone | Non-Hispanic Native Hawaiian or Other Pacific Islander; ucd-icd10-expanded; 2018-2019; National.txt |
 | 2019 | Two or More Races | Non-Hispanic More than one race; ucd-icd10-expanded; 2018-2019; National.txt |
+| | | |
 | 2020 | Hispanic | Hispanic or Latino; ucd-icd10; 2016-2020; Five Counties.txt |
 | 2020 | White alone | Non-Hispanic White; ucd-icd10; 2016-2020; California (06).txt |
 | 2020 | Black or African American alone | Non-Hispanic Black or African American; ucd-icd10; 2016-2020; Arizona (04), California (06), Oregon (41), Washington (53).txt |
 | 2020 | American Indian or Alaska Native alone | Non-Hispanic Asian or Pacific Islander; ucd-icd10; 2016-2020; Arizona (04), California (06), Oregon (41), Washington (53).txt |
 | 2020 | Native Hawaiian and Other Pacific Islander alone | Non-Hispanic Native Hawaiian or Other Pacific Islander; ucd-icd10-expanded; 2018-2020; National.txt |
 | 2020 | Two or More Races | Non-Hispanic More than one race; ucd-icd10-expanded; 2018-2020; National.txt |
+| | | |
 | 2021 | Hispanic | Hispanic or Latino; ucd-icd10; 2016-2020; Five Counties.txt |
 | 2021 | White alone | Non-Hispanic White; ucd-icd10; 2016-2020; California (06).txt |
 | 2021 | Black or African American alone | Non-Hispanic Black or African American; ucd-icd10; 2016-2020; Arizona (04), California (06), Oregon (41), Washington (53).txt |
