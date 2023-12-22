@@ -10,5 +10,6 @@
         <li><a href="Birth-Rates">Birth Rates</a></li>
         <li><a href="Migration-Rates">Migration Rates</a></li>
         <li><a href="Formation-Rates">Formation Rates</a></li>
+        <li><a href="Household-Characteristic-Rates">Household Characteristic Rates</a></li>
     </ul>
 </details>
