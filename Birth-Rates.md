@@ -38,4 +38,4 @@ _Note that pre-2018 the Non-Hispanic Native Hawaiian and Pacific Islander and No
 | 2018-2022 | Missing Race| All Ethnicity Missing Race; natality-expanded-current; (2016-2020)-(2018-2022); San Diego County.txt |
 
 ## 4 Repository Location
-The main classes, methods, and utilities associated with creating crude birth rates are contained in python/birth_rates.py
+The main classes, methods, and utilities associated with creating crude birth rates are contained in python/input_modules/birth_rates.py
