@@ -30,5 +30,5 @@ SANDAG's Cohort Component Module consists of input data modules, the main foreca
 | :----: | ----------- |
 | [Population Calculator](https://github.com/SANDAG/Cohort-Component-Model/wiki/Population-Calculator) | Calculate group quarters, households, and household characteristics from population using calculated input module rates. |
 | [Control Population](https://github.com/SANDAG/Cohort-Component-Model/wiki/Control-Population) | Control households, household characteristics, and population to asserted control totals (from SANDAG's Estimates Program) up to, and including, the launch year. |
-| Integerization and Reallocation | Round fields to integers, preserving sums, reallocating integer values when necessary to preserve constraints. |
+| [Integerization and Reallocation](https://github.com/SANDAG/Cohort-Component-Model/wiki/Integerization-and-Reallocation) | Round fields to integers, preserving sums, reallocating integer values when necessary to preserve constraints. |
 | Components of Change | Calculate the Components of Change (Deaths, Births, In/Out Migration) and create input population for next increment. |
