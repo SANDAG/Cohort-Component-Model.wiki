@@ -10,4 +10,4 @@ Integerize the calculated population, group quarters, households, and household 
 * After integerization, for each field, ensure that all constraints (e.g. HH Workers 0 <= HHs) are respected by reallocating integers from records violating constraints to records with non-zero values that do not violate constraints preserving the sum within each field.
 
 ## 4 Repository Location
-The main classes, methods, and utilities associated with controlling the calculated population totals are contained in **python/calculate_population.py**
+The main classes, methods, and utilities associated with controlling the calculated population totals are contained in **python/calculate_population.py** and **python/utilities.py**
