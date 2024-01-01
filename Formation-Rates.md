@@ -16,4 +16,4 @@ Crude group quarters and household formation rates calculated within race, sex, 
 * Finally, if there exists any race, sex, and single year of age categories such that the sum of the group quarters and household formation rates exceeds one, proportionately adjust the group quarters and household formation rates within those categories such that that sum is equal to one.
 
 ## 4 Repository Location
-The main classes, methods, and utilities associated with creating crude group quarters and household formation rates are contained in python/formation_rates.py
+The main classes, methods, and utilities associated with creating crude group quarters and household formation rates are contained in **python/input_modules/formation_rates.py**
