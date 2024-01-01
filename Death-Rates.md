@@ -56,4 +56,4 @@ _Note there is preference given to using actual race/ethnicity category data whe
 | 2021 | Two or More Races | Non-Hispanic More than one race; ucd-icd10-expanded; 2018-2019, 2021; National.txt |
 
 ## 4 Repository Location
-The main classes, methods, and utilities associated with creating crude death rates are contained in **python/death_rates.py**
+The main classes, methods, and utilities associated with creating crude death rates are contained in **python/input_modules/death_rates.py**
