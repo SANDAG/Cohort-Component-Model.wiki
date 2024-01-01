@@ -1,5 +1,5 @@
 ## 1 Overview
-Calculate the group quarters, households, and household characteristics for an input population within race, sex, and single year of age for each increment from the base year up to the launch year.
+Calculate the group quarters, households, and household characteristics for an input population within race, sex, and single year of age for each increment from the base year up to the horizon year.
 
 ## 2 Input Datasets
 * [Input Module Calculated Formation Rates](https://github.com/SANDAG/Cohort-Component-Model/wiki/Formation-Rates)
