@@ -11,4 +11,4 @@ Crude in/out migration rates are calculated within race, sex, and single year of
 * The counts of in/out migrants are merged with the total population and crude in/out migration rates are calculated simply as total in/out migrants divided by the non-military population. Migration rates >20% are then set to 20% within race, sex, and single year of age categories.
 
 ## 4 Repository Location
-The main classes, methods, and utilities associated with creating crude birth rates are contained in python/migration_rates.py
+The main classes, methods, and utilities associated with creating crude birth rates are contained in **python/input_modules/migration_rates.py**
