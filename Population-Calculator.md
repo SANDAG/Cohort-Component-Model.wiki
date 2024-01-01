@@ -3,7 +3,7 @@ Calculate the group quarters, households, and household characteristics for an i
 
 ## 2 Input Datasets
 * [Input Module Calculated Formation Rates](https://github.com/SANDAG/Cohort-Component-Model/wiki/Formation-Rates)
-* [Input Module Calculated Household Characteristic Rates](https://github.com/SANDAG/Cohort-Component-Model/wiki/Household-Characteristic-Rates)
+* [Input Module Calculated Household Characteristics Rates](https://github.com/SANDAG/Cohort-Component-Model/wiki/Household-Characteristics-Rates)
 * Population data broken down by race, sex, and single year of age
 
 ## 3 Methods
