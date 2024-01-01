@@ -15,8 +15,8 @@ The Cohort Component Method stands as a prominent legacy modeling approach withi
 SANDAG's Cohort Component Module consists of input data modules, the main forecast loop, and an integer rounding and reallocation utility. Detailed methodologies for each sub-module are specified in their relevant sub-sections.
 
 #### Table 1: CCM Input Modules
-| CCM Input Modules | Description |
-| ----------------- | ----------- |
+| Input Module | Description |
+| :----------: | ----------- |
 | [Base Year](https://github.com/SANDAG/Cohort-Component-Model/wiki/Base-Year-Population) | Generates base year population by race, sex, and single year of age. |
 | [Active-Duty Military](https://github.com/SANDAG/Cohort-Component-Model/wiki/Active%E2%80%90Duty-Military) | Separates active-duty military population from total population by race, sex, and single year of age. |
 | [Death (Mortality)](https://github.com/SANDAG/Cohort-Component-Model/wiki/Death-Rates) | Crude death rates by race, sex, and single year of age. |
@@ -25,7 +25,10 @@ SANDAG's Cohort Component Module consists of input data modules, the main foreca
 | [Formation Rates](https://github.com/SANDAG/Cohort-Component-Model/wiki/Formation-Rates) | Crude group quarters and household formation rates by race, sex, and single year of age. |
 | [Household Characteristic Rates](https://github.com/SANDAG/Cohort-Component-Model/wiki/Household-Characteristic-Rates) | Crude household characteristic rates calculated within race, sex, and single year of age for each increment from the base year up to the launch year. |
 
-#### CCM Population Calculator
-#### CCM Controls
-#### CCM Integerization and Reallocation
-#### CCM Components of Change
+#### Table 2: CCM Calculators and Annual Cycle
+| Module | Description |
+| :----: | ----------- |
+| Population Calculator | Calculate group quarters, households, and household attributes from population using input rates. |
+| Controls | Control households, household attributes, and population to asserted control totals up to, and including, the launch year. |
+| Integerization and Reallocation | Round fields to integers, preserving sums, reallocating integer values when necessary to preserve constraints. |
+| Components of Change | Calculate the Components of Change (Deaths, Births, In/Out Migration) and create input population for next increment. |
