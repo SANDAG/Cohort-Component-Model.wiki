@@ -14,4 +14,5 @@
     </ul>
 </details>
 <li><a href="Population-Calculator">Population Calculator</a></li>
-<li><a href="Control-Population">Control Population </a></li>
+<li><a href="Control-Population">Control Population</a></li>
+<li><a href="Integerization-and-Reallocation">Integerization and Reallocation</a></li>
