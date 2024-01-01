@@ -12,4 +12,5 @@
         <li><a href="Formation-Rates">Formation Rates</a></li>
         <li><a href="Household-Characteristics-Rates">Household Characteristics Rates</a></li>
     </ul>
+    <li><a href="Population-Calculator">Population Calculator</a></li>
 </details>
