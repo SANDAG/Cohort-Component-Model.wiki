@@ -23,12 +23,12 @@ SANDAG's Cohort Component Module consists of input data modules, the main foreca
 | [Birth (Fertility)](https://github.com/SANDAG/Cohort-Component-Model/wiki/Birth-Rates) | Crude birth rates by race and single year of age. |
 | [Migration](https://github.com/SANDAG/Cohort-Component-Model/wiki/Migration-Rates) | Crude in/out migration rates by race, sex, and single year of age. |
 | [Formation Rates](https://github.com/SANDAG/Cohort-Component-Model/wiki/Formation-Rates) | Crude group quarters and household formation rates by race, sex, and single year of age. |
-| [Household Characteristic Rates](https://github.com/SANDAG/Cohort-Component-Model/wiki/Household-Characteristic-Rates) | Crude household characteristic rates calculated within race, sex, and single year of age for each increment from the base year up to the launch year. |
+| [Household Characteristics Rates](https://github.com/SANDAG/Cohort-Component-Model/wiki/Household-Characteristic-Rates) | Crude household characteristics rates calculated within race, sex, and single year of age for each increment from the base year up to the launch year. |
 
 #### Table 2: CCM Calculators and Annual Cycle
 | Module | Description |
 | :----: | ----------- |
-| Population Calculator | Calculate group quarters, households, and household attributes from population using input rates. |
-| Controls | Control households, household attributes, and population to asserted control totals (from SANDAG's Estimates Program) up to, and including, the launch year. |
+| Population Calculator | Calculate group quarters, households, and household characteristics from population using calculated input module rates. |
+| Controls | Control households, household characteristics, and population to asserted control totals (from SANDAG's Estimates Program) up to, and including, the launch year. |
 | Integerization and Reallocation | Round fields to integers, preserving sums, reallocating integer values when necessary to preserve constraints. |
 | Components of Change | Calculate the Components of Change (Deaths, Births, In/Out Migration) and create input population for next increment. |
