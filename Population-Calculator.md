@@ -12,4 +12,4 @@ Calculate the group quarters, households, and household characteristics for an i
 * Apply the household characteristic rates to the formed households calculated in the prior step.
 
 ## 4 Repository Location
-The main classes, methods, and utilities associated with calculating the households, household characteristics, and population are contained in python/calculate_population.py
+The main classes, methods, and utilities associated with calculating the households, household characteristics, and population are contained in **python/calculate_population.py**
