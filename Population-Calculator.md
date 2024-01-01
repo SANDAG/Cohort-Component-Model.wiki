@@ -9,7 +9,7 @@ Calculate the group quarters, households, and household characteristics for an i
 ## 3 Methods
 * Take the increment year population and apply the group quarters formation rate to the total population, including the military population.
 * Take the increment year population and apply the household formation rate to the total civilian (non-military) population.
-* Apply the household characteristic rates to the formed households calculated in the prior step.
+* Apply the household characteristics rates to the formed households calculated in the prior step.
 
 ## 4 Repository Location
 The main classes, methods, and utilities associated with calculating the households, household characteristics, and population are contained in **python/calculate_population.py**
