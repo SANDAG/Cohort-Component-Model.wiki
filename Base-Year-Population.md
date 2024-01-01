@@ -24,4 +24,4 @@ Creates a blended estimate of the total population distribution by race, sex, an
 **TBD**
 
 ## 4 Repository Location
-The main classes, methods, and utilities associated with generating the base/launch year population are contained in **python/base_yr.py**.
+The main classes, methods, and utilities associated with generating the base/launch year population are contained in **python/input_modules/base_yr.py**.
