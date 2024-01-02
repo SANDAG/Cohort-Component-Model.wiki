@@ -8,7 +8,7 @@ The Active-Duty military population is split out from the total population withi
 * [5-year ACS PUMS persons files](https://www.census.gov/programs-surveys/acs/microdata.html)
 * [SDMAC Military Economic Impact Report (MEIR)](https://sdmac.org/reports/past-sdmac-economic-impact-reports/)
 
-### Launch Years 2010-2017
+### Increment Years 2010-2017
 * Population data broken down by race, sex, and single year of age
 * [5-year ACS PUMS persons files](https://www.census.gov/programs-surveys/acs/microdata.html)
 * [DMDC Military and Civilian Personnel by Service/Agency by State/Country](https://dwp.dmdc.osd.mil/dwp/app/dod-data-reports/workforce-reports)
