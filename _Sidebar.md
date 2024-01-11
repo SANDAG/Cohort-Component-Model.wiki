@@ -1,6 +1,6 @@
 ## Cohort Component Model
 
-<a href="home">CCM Overview</a>
+<a href="home">Overview</a>
 <details open>
     <summary>Input Modules</summary>
     <ul>
