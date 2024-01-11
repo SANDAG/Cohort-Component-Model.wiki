@@ -2,7 +2,7 @@
 
 ## 1 Overview
 
-The Cohort Component Model (CCM) is a demographic modeling system used to project the population and households of the region. The Cohort Component Method is used to developed SANDAG's Regional Forecast using assumptions regarding fertility, mortality, migration and headship rates that align with the future economy of the San Diego Metropolitan Area. 
+The Cohort Component Model is a demographic modeling system used to project the population and households of the region. The Cohort Component Method is used to developed SANDAG's Regional Forecast using assumptions regarding fertility, mortality, migration and headship rates that align with the future economy of the San Diego Metropolitan Area. 
 
 
 ## 2 Cohort Component Method
@@ -14,7 +14,7 @@ The Cohort Component Method stands as a prominent legacy modeling approach withi
 ## 3 Modules
 SANDAG's Cohort Component Module consists of input data modules, the main forecast loop, and an integer rounding and reallocation utility. Detailed methodologies for each sub-module are specified in their relevant sub-sections.
 
-#### Table 1: CCM Input Modules
+#### Table 1: Input Modules
 | Input Module | Description |
 | :----------: | ----------- |
 | [Base Year](https://github.com/SANDAG/Cohort-Component-Model/wiki/Base-Year-Population) | Generates base year population by race, sex, and single year of age. |
@@ -25,7 +25,7 @@ SANDAG's Cohort Component Module consists of input data modules, the main foreca
 | [Formation Rates](https://github.com/SANDAG/Cohort-Component-Model/wiki/Formation-Rates) | Crude group quarters and household formation rates by race, sex, and single year of age. |
 | [Household Characteristics Rates](https://github.com/SANDAG/Cohort-Component-Model/wiki/Household-Characteristic-Rates) | Crude household characteristics rates calculated within race, sex, and single year of age for each increment from the base year up to the launch year. |
 
-#### Table 2: CCM Calculators and Annual Cycle
+#### Table 2: Calculators and Annual Cycle
 | Module | Description |
 | :----: | ----------- |
 | [Population Calculator](https://github.com/SANDAG/Cohort-Component-Model/wiki/Population-Calculator) | Calculate group quarters, households, and household characteristics from population using calculated input module rates. |
