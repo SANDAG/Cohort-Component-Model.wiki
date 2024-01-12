@@ -5,8 +5,8 @@ The Cohort Component model outputs three core datasets; the Population/Household
 
 #### Table 1: Population/Households/Group Quarters information
 | Field | Type | Description | 
-| ---------- | ----------- | -- |
-| **year**          | integer | *The increment year, includes the base up to horizon year.* |
+| :---: | :--: | ----------- |
+| **year**          | integer | *The increment year; includes the base up to horizon year.* |
 | **race**          | string  | *Race/ethnicity category.* |
 | **sex**           | string  | *Sex category.* |
 | **age**           | integer | *Single year of age.* |
@@ -14,12 +14,12 @@ The Cohort Component model outputs three core datasets; the Population/Household
 | **pop_mil**       | integer | *Active-duty military population.* |
 | **gq**            | integer | *Group Quarters population*. |
 | **hh**            | integer | *Total households.* |
-| **hh_head_lf**    | integer | *Heads of households in the labor force* |
-| **child1**        | integer | *Households with children (<18) present* |
-| **senior1**       | integer | *Households with senior (>=65) present* |
-| **size1**         | integer | *Households with 1 person* |
-| **size2**         | integer | *Households with 2 people* |
-| **size3**         | integer | *Households with 3 or more people* |
+| **hh_head_lf**    | integer | *Heads of households in the labor force.* |
+| **child1**        | integer | *Households with children (<18) present.* |
+| **senior1**       | integer | *Households with senior (>=65) present.* |
+| **size1**         | integer | *Households with 1 person.* |
+| **size2**         | integer | *Households with 2 persons.* |
+| **size3**         | integer | *Households with 3 or more persons.* |
 | **workers0**      | integer | *Households with no workers.* |
 | **workers1**      | integer | *Households with 1 worker.* |
 | **workers2**      | integer | *Households with 2 workers.* |
@@ -27,5 +27,22 @@ The Cohort Component model outputs three core datasets; the Population/Household
 
 #### Table 2: Rates
 | Field | Type | Description | 
-| ---------- | ----------- | -- |
-
+| :---: | :--: | ----------- |
+| **year**            | integer | *The increment year; includes the base up to horizon year.* |
+| **race**            | string  | *Race/ethnicity category.* |
+| **sex**             | string  | *Sex category.* |
+| **age**             | integer | *Single year of age.* |
+| **rate_birth**      | float   | *Birth rate.* |
+| **rate_death**      | float   | *Death rate.* |
+| **rate_in**         | float   | *In migration rate. Includes both foreign and domestic.* |
+| **rate_out**        | float   | *Out migration rate.* |
+| **rate_gq**         | float   | *Group Quarters formation rate.* |
+| **rate_hh**         | float   | *Household formation rate.* |
+| **rate_hh_head_lf** | float   | *Labor force participation rate for heads of households.* |
+| **rate_size1**      | float   | *Household characteristic rate; households with 1 person.* |
+| **rate_size2**      | float   | *Household characteristic rate; households with 2 persons.* |
+| **rate_size3**      | float   | *Household characteristic rate; households with 3 or more persons.* |
+| **workers0**        | float   | *Household characteristic rate; households with no workers.* |
+| **workers1**        | float   | *Household characteristic rate; households with 1 worker.* |
+| **workers2**        | float   | *Household characteristic rate; households with 2 workers.* |
+| **workers3**        | float   | *Household characteristic rate; households with 3 or more workers.* |
