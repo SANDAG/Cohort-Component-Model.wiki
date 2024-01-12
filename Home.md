@@ -15,7 +15,7 @@ The Cohort Component Method stands as a prominent legacy modeling approach withi
 SANDAG's Cohort Component Module consists of input data modules, the main forecast loop, and an integer rounding and reallocation utility. Detailed methodologies for each sub-module are specified in their relevant sub-sections.
 
 #### Table 1: Input Modules
-| Input Module | Description |
+| Module | Description |
 | :----------: | ----------- |
 | [Base Year](https://github.com/SANDAG/Cohort-Component-Model/wiki/Base-Year-Population) | Generates base year population by race, sex, and single year of age. |
 | [Active-Duty Military](https://github.com/SANDAG/Cohort-Component-Model/wiki/Active%E2%80%90Duty-Military) | Separates active-duty military population from total population by race, sex, and single year of age. |
