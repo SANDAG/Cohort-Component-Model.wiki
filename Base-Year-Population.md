@@ -4,7 +4,7 @@ The population data for the base year, broken down by race, sex, and single year
 
 ## 2 Input Datasets
 ### Launch Years 2020+
-Due to issues with the 2020 Census, a blended approach is used instead of the decennial Census to create the base year 2020 population.
+Due to issues with the 2020 Census, a blended approach is used instead of the decennial Census to create the base year 2020 population for launch years occurring on or after 2020.
 * [2016-2020 5-year ACS PUMS person files](https://www.census.gov/programs-surveys/acs/microdata.html)
 * [San Diego County population projections from CA DOF vintage 2020 (2021.7.14)](https://dof.ca.gov/forecasting/demographics/projections/)
 * [2020 Census: Redistricting File (Public Law 94-171) Dataset for California](https://www.census.gov/data/datasets/2020/dec/2020-census-redistricting-summary-file-dataset.html)
