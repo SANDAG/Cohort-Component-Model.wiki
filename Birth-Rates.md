@@ -13,7 +13,7 @@ Crude birth rates are calculated within race and single year of age, restricted 
 * Crude birth rates are then calculated simply as births divided population within race and 5-year age groups and assigned back to single year of age groups.
 
 #### Table 1: CDC WONDER Exports
-_Note that pre-2018 the Non-Hispanic Native Hawaiian and Pacific Islander and Non-Hispanic More than one race categories do not exist (in 2016 the natality-expanded-current becomes available so 2018 is the first year 3-years of births are available) so the average birth rates across all race/ethnicity groups are assigned to these categories noting that the Non-Hispanic Asian birth rate is likely inflated (due to including Non-Hispanic Native Hawaiian and Pacific Islander births) as well as all other Non-Hispanic race/ethnicity groups (due to including Non-Hispanic More than one race births)._
+_Pre-2018, the Non-Hispanic Native Hawaiian or Other Pacific Islander and Non-Hispanic More than one race categories do not exist (in 2016 the natality-expanded-current becomes available so 2018 is the first year 3-years of births are available). Therefore, average birth rates across all race/ethnicity groups are assigned to these categories. Note that the Non-Hispanic Asian birth rate is likely inflated (due to including Non-Hispanic Native Hawaiian or Other Pacific Islander births) as are all other Non-Hispanic race/ethnicity groups (due to including Non-Hispanic More than one race births)._
 
 | Increment Year | Race/Ethnicity | File |
 | :---------------:| :------------: | :--: |
