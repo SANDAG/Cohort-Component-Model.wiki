@@ -59,5 +59,5 @@ The Cohort Component model outputs three core datasets; the Population/Household
 | **ins**    | integer | *In migrants. Includes both foreign and domestic.* |
 | **outs**   | integer | *Out migrants.* |
 
-## Storage Location
+## 3 Storage Location
 Output files for each increment year from base to horizon are written to the **output** folder as csv files; **population.csv**, **rates.csv**, and **components.csv**.
