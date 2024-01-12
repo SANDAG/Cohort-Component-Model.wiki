@@ -46,3 +46,15 @@ The Cohort Component model outputs three core datasets; the Population/Household
 | **workers1**        | float   | *Household characteristic rate; households with 1 worker.* |
 | **workers2**        | float   | *Household characteristic rate; households with 2 workers.* |
 | **workers3**        | float   | *Household characteristic rate; households with 3 or more workers.* |
+
+#### Table 3: Components of Change
+| Field | Type | Description | 
+| :---: | :--: | ----------- |
+| **year**   | integer | *The increment year; includes the base up to horizon year.* |
+| **race**   | string  | *Race/ethnicity category.* |
+| **sex**    | string  | *Sex category.* |
+| **age**    | integer | *Single year of age.* |
+| **deaths** | integer | *Deaths.* |
+| **births** | integer | *Births.* |
+| **ins**    | integer | *In migrants. Includes both foreign and domestic.* |
+| **outs**   | integer | *Out migrants.* |
