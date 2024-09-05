@@ -54,6 +54,14 @@ _Note there is preference given to using actual race/ethnicity category data whe
 | 2021 | Asian alone | Non-Hispanic Asian or Pacific Islander; ucd-icd10; 2016-2020; Arizona (04), California (06), Oregon (41), Washington (53).txt |
 | 2021 | Native Hawaiian or Other Pacific Islander alone | Non-Hispanic Native Hawaiian or Other Pacific Islander; ucd-icd10-expanded; 2018-2019, 2021; National.txt |
 | 2021 | Two or More Races | Non-Hispanic More than one race; ucd-icd10-expanded; 2018-2019, 2021; National.txt |
+| | | |
+| 2022 | Hispanic | Hispanic or Latino; ucd-icd10; 2016-2020; Five Counties.txt |
+| 2022 | White alone | Non-Hispanic White; ucd-icd10; 2016-2020; California (06).txt |
+| 2022 | Black or African American alone | Non-Hispanic Black or African American; ucd-icd10; 2016-2020; Arizona (04), California (06), Oregon (41), Washington (53).txt |
+| 2022 | American Indian or Alaska Native alone | Non-Hispanic American Indian or Alaska Native; ucd-icd10; 2016-2020; National.txt |
+| 2022 | Asian alone | Non-Hispanic Asian or Pacific Islander; ucd-icd10; 2016-2020; Arizona (04), California (06), Oregon (41), Washington (53).txt |
+| 2022 | Native Hawaiian or Other Pacific Islander alone | Non-Hispanic Native Hawaiian or Other Pacific Islander; ucd-icd10-expanded; 2018-2019, 2021-2022; National.txt |
+| 2022 | Two or More Races | Non-Hispanic More than one race; ucd-icd10-expanded; 2018-2019, 2021-2022; National.txt |
 
 ## 4 Repository Location
 The main classes, methods, and utilities associated with creating crude death rates are contained in **python/input_modules/death_rates.py**
