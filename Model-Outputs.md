@@ -42,6 +42,8 @@ The Cohort Component model outputs three core datasets; the Population/Household
 | **rate_size1**      | float   | *Household characteristic rate; households with 1 person.* |
 | **rate_size2**      | float   | *Household characteristic rate; households with 2 persons.* |
 | **rate_size3**      | float   | *Household characteristic rate; households with 3 or more persons.* |
+| **rate_child1**     | float   | *Household characteristic rate; households with 1 or more children (<18).* |
+| **rate_senior1**    | float   | *Household characteristic rate; households with 1 or more seniors (>=65).* |
 | **workers0**        | float   | *Household characteristic rate; households with no workers.* |
 | **workers1**        | float   | *Household characteristic rate; households with 1 worker.* |
 | **workers2**        | float   | *Household characteristic rate; households with 2 workers.* |
