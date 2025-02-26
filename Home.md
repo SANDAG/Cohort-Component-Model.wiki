@@ -2,7 +2,7 @@
 
 ## 1 Overview
 
-The Cohort Component Model is a demographic modeling system used to project the population and households of the region. The Cohort Component Method is used to develop SANDAG's Regional Forecast using assumptions regarding fertility, mortality, migration and headship rates that align with the future economy of the San Diego Metropolitan Area. 
+The Cohort Component Model is a demographic modeling system used to project the population and households of the region. The Cohort Component Method is used to develop SANDAG's Regional Forecast using assumptions regarding fertility, mortality, and migration that align with the future of the San Diego Metropolitan Area. 
 
 
 ## 2 Cohort Component Method
