@@ -1,18 +1,23 @@
 ## 1 Overview
+
 Crude death rates are calculated within race, sex, and single year of age for each increment from the base year up to the launch year.
-* **TBD - Utility to grow/decay death rates to meet horizon year expectations.**
+
+*   **TBD - Utility to grow/decay death rates to meet horizon year expectations.**
 
 ## 2 Input Datasets
-* [Social Security Actuarial Life Table](https://www.ssa.gov/oact/STATS/table4c6.html)
-* [CDC WONDER ucd-icd10: 1999-2020: Underlying Cause of Death by Bridged-Race Categories](https://wonder.cdc.gov/ucd-icd10.html)
-* [CDC WONDER ucd-icd10-expanded: 2018-2021: Underlying Cause of Death by Single-Race Categories](https://wonder.cdc.gov/ucd-icd10-expanded.html)
+
+*   [Social Security Actuarial Life Table](https://www.ssa.gov/oact/STATS/table4c6.html)
+*   [CDC WONDER ucd-icd10: 1999-2020: Underlying Cause of Death by Bridged-Race Categories](https://wonder.cdc.gov/ucd-icd10.html)
+*   [CDC WONDER ucd-icd10-expanded: 2018-2021: Underlying Cause of Death by Single-Race Categories](https://wonder.cdc.gov/ucd-icd10-expanded.html)
 
 ## 3 Methods
-* Death rates are calculated for ages < 85 from CDC WONDER by simply dividing raw deaths by population for each race, sex, and single year of age category after setting "Suppressed" raw deaths (values < 10) to values of 4.5 and 0 raw deaths to values of 1. This strategy avoids missing value records and implausible 0% death rates. The CDC WONDER data sources used for each base/launch year within race/ethnicity categories is shown below.
-* For ages >= 85 the Social Security Actuarial Life Table is used for the chosen base/launch year, substituting the 2019 dataset for base/launch years 2020 and 2021 due to the outsize impact of COVID-19 on geriatric death rates. Note that there was no data published for 2012 or 2018 so those base/launch years default to the previous years of 2011 and 2017.
+
+*   Death rates are calculated for ages < 85 from CDC WONDER by simply dividing raw deaths by population for each race, sex, and single year of age category after setting "Suppressed" raw deaths (values < 10) to values of 4.5 and 0 raw deaths to values of 1. This strategy avoids missing value records and implausible 0% death rates. The CDC WONDER data sources used for each base/launch year within race/ethnicity categories is shown below.
+*   For ages >= 85 the Social Security Actuarial Life Table is used for the chosen base/launch year, substituting the 2019 dataset for base/launch years 2020 and 2021 due to the outsize impact of COVID-19 on geriatric death rates. Note that there was no data published for 2012 or 2018 so those base/launch years default to the previous years of 2011 and 2017.
 
 #### Table 1: CDC WONDER Exports
-_Note there is preference given to using actual race/ethnicity category data when available (in 2018 the ucd-icd10-expanded becomes available), 5-year rates, and never including both 2020 and 2021 datasets together due to the outsize impact of COVID-19; in that respective order._
+
+*Note there is preference given to using actual race/ethnicity category data when available (in 2018 the ucd-icd10-expanded becomes available), 5-year rates, and never including both 2020 and 2021 datasets together due to the outsize impact of COVID-19; in that respective order.*
 | Increment Year | Race/Ethnicity | File |
 | :---------------:| :------------: | :--: |
 | 2010-2017 | Hispanic | Hispanic or Latino; ucd-icd10; (2006-2013)-(2010-2017); Five Counties.txt |
@@ -64,4 +69,5 @@ _Note there is preference given to using actual race/ethnicity category data whe
 | 2022 | Two or More Races | Non-Hispanic More than one race; ucd-icd10-expanded; 2018-2019, 2021-2022; National.txt |
 
 ## 4 Repository Location
-The main classes, methods, and utilities associated with creating crude death rates are contained in **python/input_modules/death_rates.py**
+
+The main classes, methods, and utilities associated with creating crude death rates are contained in **python/input\_modules/death\_rates.py**
