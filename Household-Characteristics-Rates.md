@@ -30,3 +30,5 @@ When household characteristics rates are applied to the [Launch Year Population]
 ## Household Characteristics Rates
 
 Household characteristics rates are calculated from the Census Bureau ACS 5-year PUMS by age group, sex, and ethnicity. The rates are then uniformly assigned to the launch year households across single year of age wthin each age group. They are then adjusted such that when applied they result in integer values within single year of age, sex, and ethnicity categories and that the regional totals equal the totals from SANDAG's Estimates Program and remain consistent with the launch year households within each category.
+
+*See the **python/input\_modules/hh\_characteristics\_rates.py** file and **sql/hh\_characteristics\_rates** folder for underlying code used by the module.*
