@@ -41,7 +41,6 @@ The individual datasets are described below.
 | **rate\_death**       | float   | *Death rate* |
 | **rate\_in**          | float   | *In migration rate; includes both foreign and domestic* |
 | **rate\_out**         | float   | *Out migration rate* |
-| **rate\_gq\_college**  | float   | *College group quarters formation rate* |
 | **rate\_gq\_other**    | float   | *Other group quarters formation rate* |
 | **rate\_hh**          | float   | *Household formation rate* |
 | **rate\_hh\_size1**    | float   | *Household characteristic rate; households with 1 person* |
