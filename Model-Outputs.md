@@ -67,14 +67,17 @@ The individual datasets are described below.
 
 | Field | Type | Description |
 | :---: | :--: | ----------- |
-| **year**      | integer | *The increment year; includes the launch up to horizon year* |
-| **age**       | integer | *Single year of age* |
-| **sex**       | string  | *Sex category* |
-| **ethnicity** | string  | *Race/ethnicity category* |
-| **births**    | integer | *Births* |
-| **deaths**    | integer | *Deaths* |
-| **ins**       | integer | *In migrants; includes both foreign and domestic* |
-| **outs**      | integer | *Out migrants* |
+| **year**           | integer | *The increment year; includes the launch up to horizon year* |
+| **age**            | integer | *Single year of age* |
+| **sex**            | string  | *Sex category* |
+| **ethnicity**      | string  | *Race/ethnicity category* |
+| **births**         | integer | *Births* |
+| **deaths**         | integer | *Deaths* |
+| **ins**            | integer | *In migrants; includes both foreign and domestic* |
+| **outs**           | integer | *Out migrants* |
+| **gq\_mil\_adj**     | integer | *Adjustments made to military group quarters* |
+| **gq\_prison\_adj**  | integer | *Adjustments made to prison group quarters* |
+| **gq\_college\_adj** | integer | *Adjustments made to college group quarters* |
 
 # Storage Location
 
