@@ -1,4 +1,4 @@
-This module generates groups quarters and household formation rates by single year of age, sex, and race/ethnicity for the launch year. At this time, formation rates are held constant through the entirety of the forecast. The "Group Quarters - College", "Group Quarters - Military", and "Group Quarters - Institutional Correctional Facilities" populations are excluded from this module and held constant from the launch year, unless optional control totals are provided for post-launch years.
+This module generates groups quarters and household formation rates by single year of age, sex, and race/ethnicity for the launch year. At this time, formation rates are held constant through the entirety of the forecast. The "Group Quarters - College", "Group Quarters - Military", and "Group Quarters - Institutional Correctional Facilities" populations are excluded from this module and held constant from the launch year, unless future development indicates growth in post-launch years.
 
 # Inputs
 
@@ -22,7 +22,7 @@ When household formation rates are applied to the [Launch Year Population](https
 
 Group quarters formations rates are retrieved directly from the [Launch Year Population](https://github.com/SANDAG/Cohort-Component-Model/wiki/Launch-Year-Population). This ensures consistency between launch year group quarters populations and formation rates.
 
-Only *Group Quarters - Other* rates are calculated as the regional forecast assumes constant *Group Quarters - College*, *Group Quarters - Military*, and *Group Quarters - Institutional Correctional Facilities* populations for the entirety of the forecast, unless optional control totals are provided for post-launch years.
+Only *Group Quarters - Other* rates are calculated as the regional forecast assumes constant *Group Quarters - College*, *Group Quarters - Military*, and *Group Quarters - Institutional Correctional Facilities* populations for the entirety of the forecast, unless future development is provided for post-launch years.
 
 ## Household Formation Rates
 
